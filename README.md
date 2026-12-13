@@ -125,7 +125,14 @@ pytest -v
 
 ## Dashboard Preview
 
-> *Add screenshots of your 3 Power BI report pages inside `docs/screenshots/` and link them below:*
-> -`docs/screenshots/01_executive_overview.png` — Executive Last-Mile SLA & City Comparison
-> -`docs/screenshots/02_dark_store_pareto.png` — Dark Store Bottleneck Map & Pareto Audit
-> -`docs/screenshots/03_ev_fleet_and_skus.png` — EV Fleet Energy Efficiency & SKU Stockout Heatmap
+### 1. Executive Last-Mile SLA & City Comparison
+
+![Executive Overview](docs/screenshots/01_executive_overview.png)
+
+### 2. Dark Store Bottleneck Map & Pareto Audit
+
+![Dark Store Bottlenecks](docs/screenshots/02_dark_store_pareto.png)
+
+### 3. EV Fleet Energy Efficiency & SKU Stockout Heatmap
+
+![EV Fleet and SKUs](docs/screenshots/03_ev_fleet_and_skus.png)
