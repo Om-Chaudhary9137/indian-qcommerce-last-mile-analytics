@@ -1,0 +1,23 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Python Bytecode & Pytest Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Raw Kaggle CSVs (Keep repo lightweight; instructions in README to download)
+data/raw/*.csv
+
+# Power BI Temporary Backup/Lock Files
+*.pbix.bak
+~$*.pbix
+
+# OS & Editor Files
+.vscode/
